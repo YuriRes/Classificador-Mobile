@@ -1,0 +1,59 @@
+# =============================================================================
+# PUBSPEC.YAML - CONFIGURAÇÃO DO PROJETO FLUTTER
+# =============================================================================
+# Este arquivo define as dependências e metadados do projeto.
+# É equivalente ao package.json do Node.js ou requirements.txt do Python.
+# =============================================================================
+
+name: text_classifier
+description: "Aplicativo de classificação de texto usando API REST"
+
+# Versão do aplicativo (versão+build)
+# O número após o + é o build number (usado para atualizações)
+version: 1.0.0+1
+
+# Versão mínima do SDK Dart requerida
+environment:
+  sdk: ^3.5.0
+
+# =============================================================================
+# DEPENDÊNCIAS - PACOTES NECESSÁRIOS PARA O APP
+# =============================================================================
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Pacote HTTP para fazer requisições REST
+  # Documentação: https://pub.dev/packages/http
+  http: ^1.2.2
+
+  # Ícones do Material Design (incluídos por padrão)
+  cupertino_icons: ^1.0.8
+
+# =============================================================================
+# DEPENDÊNCIAS DE DESENVOLVIMENTO
+# =============================================================================
+# Usadas apenas durante o desenvolvimento (testes, linting, etc.)
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Regras de lint recomendadas pelo time do Flutter
+  flutter_lints: ^5.0.0
+
+# =============================================================================
+# CONFIGURAÇÃO DO FLUTTER
+# =============================================================================
+flutter:
+  # Habilita o uso dos widgets do Material Design
+  uses-material-design: true
+
+  # Assets (imagens, fontes, etc.) podem ser adicionados aqui:
+  # assets:
+  #   - images/
+
+  # Fontes customizadas podem ser adicionadas aqui:
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: fonts/Roboto-Regular.ttf
